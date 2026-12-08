@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Drawing App - Mananiyaa</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app">
+<h2>🎨 Mananiyaa's Drawing App</h2>
+<div class="toolbar">
+<label>Shape:</label>
+<button onclick="setTool('line')" id="btn-line" class="active">✏️ Line</button>
+<button onclick="setTool('circle')" id="btn-circle">⭕ Circle</button>
+<button onclick="setTool('rect')" id="btn-rect">▭ Rectangle</button>
+<button onclick="setTool('eraser')" id="btn-eraser">🧽 Eraser</button>
+<label>Color: <input type="color" id="color" value="#ff1493"></label>
+<label>Width: <input type="range" id="width" min="1" max="30" value="5"></label>
+<button onclick="clearCanvas()" class="clear">🗑️ Clear</button>
+</div>
+<canvas id="canvas" width="800" height="450"></canvas>
+<p>Draw anything! - By Mananiyaa</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

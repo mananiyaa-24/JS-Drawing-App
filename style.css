@@ -1,0 +1,8 @@
+body{background:#fdf2f8;display:flex;justify-content:center;font-family:Arial;margin:20px}
+.app{background:white;padding:20px;border-radius:20px;box-shadow:0 0 20px #aaa;text-align:center}
+.app h2{color:#be185d;margin:0 0 15px}
+.toolbar{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin-bottom:15px;background:#fce7f3;padding:12px;border-radius:12px}
+button{padding:8px 14px;border:none;border-radius:8px;background:white;cursor:pointer;font-weight:bold}
+button.active{background:#be185d;color:white}
+.clear{background:#fde68a}
+#canvas{border:3px solid #be185d;border-radius:12px;background:white;cursor:crosshair;max-width:100%}
